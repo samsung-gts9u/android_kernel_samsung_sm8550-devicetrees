@@ -10407,7 +10407,7 @@
 
 			pogo_touchpad {
 				compatible = "stm,touchpad";
-				touchpad,invert = <0x00 0x01 0x01>;
+				touchpad,invert = <0x00 0x00 0x00>;
 				touchpad,support_keyboard_model = <0xf9 0xf8 0xfe 0xd3 0xd6 0x51>;
 			};
 
