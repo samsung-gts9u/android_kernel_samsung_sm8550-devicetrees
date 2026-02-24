@@ -54,7 +54,6 @@ endif
 
 ifeq ($(CONFIG_SEC_PLATFORM_GTS9UWIFI),y)
 SAMSUNG_KALAMA_BOARDS += \
-    gts9uwifi_eur_open_w00_r00.dtbo \
     gts9uwifi_eur_open_w00_r03.dtbo
 endif
 
